@@ -69,7 +69,7 @@ ul {
 
 }
 
-main {
+.first-card ,.sec-card ,.third-card{
     max-width: 780px;
     margin: 50px auto 90px;
     background: #fffdf8;
@@ -103,6 +103,7 @@ h2 {
 .main-courses,
 .desserts {
     margin-bottom: 50px;
+    
 }
 
 .tagline {
